@@ -1,0 +1,2 @@
+# proj_079-nigeria-real-estate-acquisition-and-property-visit-project
+A comprehensive project focused on acquiring a real estate company in Nigeria through due diligence, market research, and legal processes, followed by a property visit to Seun's house as part of the investment evaluation or relationship building activities. This project combines business acquisition strategy with on-ground property assessment to en
